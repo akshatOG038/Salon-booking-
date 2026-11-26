@@ -1,0 +1,8 @@
+{
+  "name": "Maison Sora",
+  "description": "Architectural hair atelier & botanical scalp sanctuary featuring curated salon services, master stylist portfolios, and instant online booking with integrated payment checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
